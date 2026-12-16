@@ -1,0 +1,6 @@
+{
+  "name": "Neon Dash",
+  "description": "Juego arcade espacial de estética neón: esquiva bloques, recoge estrellas y consigue el mejor récord.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
